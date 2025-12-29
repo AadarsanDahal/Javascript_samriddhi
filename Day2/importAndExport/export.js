@@ -1,3 +1,11 @@
-const pi = 3.14159;
-const calculateAreaOfCircle =  (r) => PI*r*r;
-const calculatePerimeterOfCircle = (r) => 2*PI*r;
+export const pi = 3.14159;
+const calculateAreaOfCircle =  (r) => pi*r*r;
+export default calculateAreaOfCircle ;
+// export calculateAreaOfCircle;
+
+const calculatePerimeterOfCircle = (r) => 2*pi*r;
+// export default calculatePerimeterOfCircle  ;   
+
+export {calculateAreaOfCircle,calculatePerimeterOfCircle};
+
+ 
