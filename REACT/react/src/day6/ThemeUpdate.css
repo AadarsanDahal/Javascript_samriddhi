@@ -1,0 +1,25 @@
+.card{
+
+    background-color: red;
+color: white;
+height: 400px;
+width: 300px;
+padding: 20px;
+border-radius: 10px;
+margin: auto;
+justify-content: center;
+align-items: center;
+
+}
+
+.dark{
+    background-color: rgb(0, 0, 0);
+color: white;
+height: 400px;
+width: 300px;
+padding: 20px;
+border-radius: 10px;
+margin: auto;
+justify-content: center;
+align-items: center;
+}
